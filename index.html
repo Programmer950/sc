@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Simple Auth App</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div id="app">
+        <!-- Auth Section (Login & Signup) -->
+        <div id="auth-container" class="container">
+            <!-- Login Form -->
+            <div id="login-section">
+                <form id="login-form">
+                    <h2>Login</h2>
+                    <div class="input-group">
+                        <label for="login-username">Username</label>
+                        <input type="text" id="login-username" required>
+                    </div>
+                    <div class="input-group">
+                        <label for="login-password">Password</label>
+                        <input type="password" id="login-password" required>
+                    </div>
+                    <div class="checkbox-group">
+                        <input type="checkbox" id="remember-me">
+                        <label for="remember-me">Remember Me</label>
+                    </div>
+                    <button type="submit">Login</button>
+                    <p class="toggle-text">Don't have an account? <a href="#" id="show-signup">Sign Up</a></p>
+                    <p id="login-error" class="error-message"></p>
+                </form>
+            </div>
+
+            <!-- Signup Form -->
+            <div id="signup-section" class="hidden">
+                <form id="signup-form">
+                    <h2>Create Account</h2>
+                    <div class="input-group">
+                        <label for="signup-username">Username</label>
+                        <input type="text" id="signup-username" required>
+                    </div>
+                    <div class="input-group">
+                        <label for="signup-email">Email</label>
+                        <input type="email" id="signup-email" required>
+                    </div>
+                    <div class="input-group">
+                        <label for="signup-password">Password</label>
+                        <input type="password" id="signup-password" required>
+                    </div>
+                    <button type="submit">Sign Up</button>
+                    <p class="toggle-text">Already have an account? <a href="#" id="show-login">Login</a></p>
+                    <p id="signup-error" class="error-message"></p>
+                </form>
+            </div>
+        </div>
+
+        <!-- Dashboard Section -->
+        <div id="dashboard-container" class="container hidden">
+            <header>
+                <div class="user-info">
+                    <div class="avatar"></div>
+                    <h2>Welcome, <span id="display-username"></span>!</h2>
+                </div>
+                <button id="logout-btn">Logout</button>
+            </header>
+            <main>
+                <p class="subtitle">Quick Overview</p>
+                <div class="stats-grid">
+                    <div class="stat-card">
+                        <h3>Profile</h3>
+                        <p>View and edit your profile settings.</p>
+                        <a href="#" class="card-link">Manage Profile</a>
+                    </div>
+                    <div class="stat-card">
+                        <h3>Settings</h3>
+                        <p>Manage your account preferences.</p>
+                        <a href="#" class="card-link">Account Settings</a>
+                    </div>
+                    <div class="stat-card">
+                        <h3>Messages</h3>
+                        <p>You have 3 new notifications.</p>
+                        <a href="#" class="card-link">View Inbox</a>
+                    </div>
+                </div>
+            </main>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
